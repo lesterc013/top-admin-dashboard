@@ -70,3 +70,11 @@ html {
 .company-name {
   font-size: 3rem;
 }
+
+.sidebar > ul {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding-left: 2rem;
+  list-style-type: none;
+}
