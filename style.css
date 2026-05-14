@@ -54,6 +54,7 @@ html {
 .sidebar-title {
   display: flex;
   align-items: center;
+  gap: 1rem;
 }
 
 .company-icon {
@@ -69,6 +70,7 @@ html {
 
 .company-name {
   font-size: 3rem;
+  padding-right: 1rem;
 }
 
 .sidebar > ul {
