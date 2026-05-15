@@ -260,3 +260,7 @@ button:focus {
 .card > p {
   color: #7e8285;
 }
+
+.card-icons > img {
+  height: var(--icon-size);
+}
