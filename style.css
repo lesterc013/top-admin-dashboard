@@ -234,11 +234,18 @@ button:focus {
 
 .main-content {
   --main-content-gap: 20px;
+  --main-content-border-radius: 8px;
+  --main-content-text-colour: #7e8285;
+
   display: grid;
   grid-template-columns: 3fr 1fr;
   gap: var(--main-content-gap);
   padding: 3rem 1rem;
   background-color: #d7dde2;
+}
+
+.main-content p {
+  color: var(--main-content-text-colour);
 }
 
 .cards {
@@ -251,16 +258,12 @@ button:focus {
 .card {
   height: 200px;
   background-color: white;
-  border-radius: 8px;
+  border-radius: var(--main-content-border-radius);
   padding: 2rem 2rem 2rem 2rem;
   box-shadow: 6px 0px orange inset;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-}
-
-.card p {
-  color: #7e8285;
 }
 
 .card-icons {
@@ -271,4 +274,22 @@ button:focus {
 
 .card-icons > img {
   height: var(--icon-size);
+}
+
+.rightbar p {
+  font-size: 1.4rem;
+}
+
+.announcements {
+  background-color: white;
+  padding: 0 2rem;
+  border-radius: var(--main-content-border-radius);
+}
+
+.announcements > div {
+  padding: 2rem 0;
+}
+
+.announcements > div:not(:last-child) {
+  border-bottom: solid 1px var(--main-content-text-colour);
 }
