@@ -13,6 +13,7 @@
   font-size: 62.5%;
   --standard-font-size: 1.6rem;
   --bold-font-weight: 600;
+  --icon-size: 2rem;
 }
 
 body,
@@ -106,6 +107,42 @@ a:visited {
 }
 
 .sidebar-links img {
-  height: 2rem;
+  height: var(--icon-size);
   width: auto;
+}
+
+.header {
+  display: grid;
+  /* Might want it to be auto auto to size according to each of the row contents */
+  grid-template-rows: 1fr 1fr;
+  padding: 1rem 2rem;
+}
+
+.header-icon {
+  height: var(--icon-size);
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-top-right {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+  /* So that super long names won't push the right container all the way to the left */
+  max-width: 33%;
+}
+
+.small-avatar-name {
+  /* To handle super long names */
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.small-avatar {
+  border-radius: 50%;
+  height: 4rem;
 }
