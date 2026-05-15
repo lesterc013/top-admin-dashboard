@@ -51,7 +51,7 @@ a:visited {
 
 .container {
   display: grid;
-  min-height: 100%;
+  /* min-height: 100%; */
   grid-template-columns: minmax(200px, 256px) 3fr;
   grid-template-rows: auto 1fr;
 }
@@ -248,6 +248,12 @@ button:focus {
   color: var(--main-content-text-colour);
 }
 
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
 .cards {
   display: grid;
   /* Auto fitting as many cards as possible of width 300px */
@@ -276,6 +282,12 @@ button:focus {
   height: var(--icon-size);
 }
 
+.rightbar {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
 .rightbar p {
   font-size: 1.4rem;
 }
@@ -287,18 +299,19 @@ button:focus {
   border-radius: var(--main-content-border-radius);
 }
 
+.announcements-container,
+.trending-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
 .announcements > div {
   padding: 2rem 0;
 }
 
 .announcements > div:not(:last-child) {
   border-bottom: solid 1px var(--main-content-text-colour);
-}
-
-.trending-container {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
 }
 
 .trend > img {
