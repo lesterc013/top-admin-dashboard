@@ -250,15 +250,21 @@ button:focus {
   height: 200px;
   background-color: white;
   border-radius: 8px;
-  padding: 2rem 1rem 2rem 2rem;
+  padding: 2rem 2rem 2rem 2rem;
   box-shadow: 6px 0px orange inset;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
 
-.card > p {
+.card p {
   color: #7e8285;
+}
+
+.card-icons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 2rem;
 }
 
 .card-icons > img {
