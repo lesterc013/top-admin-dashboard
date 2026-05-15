@@ -235,4 +235,28 @@ button:focus {
 .main-content {
   display: grid;
   grid-template-columns: 3fr 1fr;
+  padding: 3rem 1rem;
+  background-color: #d7dde2;
+}
+
+.cards {
+  display: grid;
+  /* Auto fitting as many cards as possible of width 300px */
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  height: 200px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 2rem 1rem 2rem 2rem;
+  box-shadow: 6px 0px orange inset;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card > p {
+  color: #7e8285;
 }
