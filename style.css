@@ -41,12 +41,8 @@ a {
   cursor: pointer;
 }
 
-a:hover {
+.sidebar a:hover {
   color: antiquewhite;
-}
-
-a:visited {
-  color: rgb(253, 215, 165);
 }
 
 .container {
@@ -101,7 +97,7 @@ a:visited {
   list-style-type: none;
 }
 
-.sidebar-links > li {
+.sidebar-links > li > a {
   font-weight: var(--bold-font-weight);
   display: flex;
   align-items: center;
@@ -186,16 +182,20 @@ a:visited {
   gap: 2rem;
 }
 
-.header-bottom-right > button {
-  background-color: var(--page-colour-theme);
+button {
   outline: none;
   border: none;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0);
+}
+
+.header-bottom-right > button {
+  background-color: var(--page-colour-theme);
   color: white;
   width: 80px;
   height: 40px;
   border-radius: 2rem;
   font-weight: var(--bold-font-weight);
-  cursor: pointer;
 }
 
 .header-bottom-right > button:hover,
@@ -289,7 +289,7 @@ button:focus {
   gap: 2rem;
 }
 
-.card-icons > img {
+.card-icons img {
   height: var(--icon-size);
 }
 
