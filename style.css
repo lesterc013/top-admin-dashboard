@@ -262,7 +262,7 @@ button:focus {
 }
 
 .card {
-  height: 200px;
+  height: 250px;
   background-color: white;
   border-radius: var(--main-content-border-radius);
   padding: 2rem 2rem 2rem 2rem;
@@ -270,6 +270,14 @@ button:focus {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+}
+
+.card-text p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+  overflow: hidden;
 }
 
 .card-icons {
@@ -312,6 +320,14 @@ button:focus {
 
 .announcements > div:not(:last-child) {
   border-bottom: solid 1px var(--main-content-text-colour);
+}
+
+.announcements p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
 }
 
 .trend > img {
